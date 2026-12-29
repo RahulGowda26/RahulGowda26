@@ -1,70 +1,106 @@
 <div align="center">
 
-# Hi, I'm Rahul Gowda
+# Rahul Gowda
 
-**Full-Stack Developer • Building practical web apps & database-backed systems**
+<a href="https://github.com/RahulGowda26">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=21&duration=3000&pause=1000&color=38BDF8&center=true&vCenter=true&width=640&lines=Building+ideas+into+real+products.;Exploring+AI+%26+Software+Engineering.;Creating+systems%2C+not+just+code.;Cybersecurity+%E2%80%A2+Full-Stack+%E2%80%A2+3D+Web" alt="Typing SVG" />
+</a>
 
-[![GitHub](https://img.shields.io/badge/GitHub-RahulGowda26-181717?style=for-the-badge&logo=github)](https://github.com/RahulGowda26)
-[![Followers](https://img.shields.io/github/followers/RahulGowda26?style=for-the-badge&logo=github&color=0E463C)](https://github.com/RahulGowda26?tab=followers)
+<br/>
+
+<a href="https://github.com/RahulGowda26">
+  <img src="https://img.shields.io/badge/GitHub-RahulGowda26-181717?style=for-the-badge&logo=github" alt="GitHub" />
+</a>
+<img src="https://img.shields.io/github/followers/RahulGowda26?style=for-the-badge&logo=github&color=0E463C" alt="Followers" />
 
 </div>
 
 ---
 
 ### About Me
-- Building full-stack web applications with **Node.js, Express, PostgreSQL & Supabase**
-- Focused on clean UI design, solid relational database schemas, and real-world CRUD workflows
-- Interested in backend architecture, multi-tenant apps, and developer tooling
-- Based in **India**
+
+I'm **Rahul**, a developer focused on turning ambitious ideas into reliable, real-world software. I work across cybersecurity, full-stack systems, AI-powered workflows, and interactive 3D experiences.
+
+> *"The best way to learn technology is to build something meaningful with it."*
+
+- Shipping practical, database-backed software products
+- Exploring **AI, automation, and intelligent systems**
+- Building in **cybersecurity, cryptography, and privacy**
+- Experimenting with **immersive 3D and interactive web experiences**
+- Constantly learning, iterating, and refining systems end-to-end
+
+---
+
+### Featured Projects
+
+| Project | Focus | Description |
+| :--- | :---: | :--- |
+| **[Fieldnote](https://github.com/RahulGowda26/Library-management-system)** | Full-Stack | Multi-tenant library management system with PostgreSQL/Supabase, auth, automated fines, member portal & backups. |
+| **[Sentinel](https://github.com/RahulGowda26/Personal-Digital-hygiene-app)** | Security | Personal digital security companion with privacy tools and device checkups. |
+| **[Galactic War](https://github.com/RahulGowda26/Galactic-War)** | 3D / Game | Cinematic 3D space combat simulator with tactical systems and campaign gameplay. |
+| **[CryptoDrishti](https://github.com/RahulGowda26/CryptoDrishti)** | Cryptography | Cryptographic inventory and quantum-risk planning for software systems. |
+| **[HobbyCircle](https://github.com/RahulGowda26/HobbyCircle)** | Social | Real-time social platform connecting college students through shared interests. |
+| **[XamX](https://github.com/RahulGowda26/XamX)** | EdTech | Examination management and secure academic workflow platform. |
+| **[FORAY](https://github.com/RahulGowda26/foray-web)** | Web | Multi-page product launch website with Android release and iOS signup workflows. |
 
 ---
 
 ### Tech Stack
 
-**Languages**
+**Core Languages**
 
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![C](https://img.shields.io/badge/C-A8B9CC?style=flat-square&logo=c&logoColor=black)
-![C++](https://img.shields.io/badge/C++-00599C?style=flat-square&logo=cplusplus&logoColor=white)
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
-![SQL](https://img.shields.io/badge/SQL-336791?style=flat-square&logo=postgresql&logoColor=white)
+<p>
+  <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python" />
+  <img src="https://img.shields.io/badge/C-A8B9CC?style=flat-square&logo=c&logoColor=black" alt="C" />
+  <img src="https://img.shields.io/badge/C++-00599C?style=flat-square&logo=cplusplus&logoColor=white" alt="C++" />
+  <img src="https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white" alt="HTML5" />
+  <img src="https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white" alt="CSS3" />
+  <img src="https://img.shields.io/badge/SQL-336791?style=flat-square&logo=postgresql&logoColor=white" alt="SQL" />
+</p>
 
-**Backend & Databases**
+**Full Stack, 3D & Tools**
 
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=node.js&logoColor=white)
-![Express](https://img.shields.io/badge/Express-000000?style=flat-square&logo=express&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
-![Supabase](https://img.shields.io/badge/Supabase-3ECF8E?style=flat-square&logo=supabase&logoColor=white)
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
-
-**Tools**
-
-![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)
-![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=flat-square&logo=visualstudiocode&logoColor=white)
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=python,c,cpp,html,css,postgres,js,ts,react,nodejs,express,threejs,vite,supabase,git,github,vscode&perline=9" alt="Tech Stack Icons" />
+</p>
 
 ---
 
-### Featured Project
+### Areas of Interest
 
-**[Fieldnote — Library Management System](https://github.com/RahulGowda26/Library-management-system)**
-> Full-stack library desk & member self-service portal built with **Node.js, Express, and PostgreSQL/Supabase**.
-- Multi-tenant authentication (`scrypt` + signed HTTP-only cookies) with complete per-account data isolation
-- Catalog, author, member, circulation, reservation, and automated overdue fine triggers (`₹5/day`, capped at `₹500`)
-- All-or-nothing CSV/JSON imports, `GROUP BY ... HAVING` analytics reports, and per-account SQL/JSON backups
+| Engineering | Applied Domains |
+| :--- | :--- |
+| Full-Stack Development | Artificial Intelligence & Intelligent Systems |
+| Software Architecture | Cybersecurity & Cryptography |
+| Product Engineering | Game Development & 3D Graphics |
 
 ---
 
-### GitHub Stats
+### GitHub Activity
 
 <div align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=RahulGowda26&show_icons=true&theme=default&hide_border=true" alt="Rahul's GitHub Stats" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=RahulGowda26&layout=compact&theme=default&hide_border=true" alt="Top Languages" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=RahulGowda26&show_icons=true&theme=transparent&hide_border=true&rank_icon=github" alt="GitHub Stats" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=RahulGowda26&layout=compact&theme=transparent&hide_border=true" alt="Top Languages" />
 </div>
 
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=RahulGowda26&theme=transparent&hide_border=true" alt="GitHub Streak" />
+</p>
+
+<p align="center">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=RahulGowda26&theme=github-compact&hide_border=true&area=true" width="100%" alt="Contribution Activity Graph" />
+</p>
+
 ---
 
 <div align="center">
-  <sub>Thanks for stopping by! Feel free to explore my pinned repositories.</sub>
+
+<a href="https://github.com/RahulGowda26">
+  <img src="https://img.shields.io/badge/Follow_on_GitHub-RahulGowda26-181717?style=for-the-badge&logo=github" alt="Follow on GitHub" />
+</a>
+
+<br/><br/>
+
+<sub><i>Curiosity drives ideas. Building turns them into reality.</i></sub>
+
 </div>
