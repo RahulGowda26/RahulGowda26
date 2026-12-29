@@ -68,13 +68,6 @@ currently:   Building, experimenting, and shipping real products
       <p>Examination management and secure academic workflow platform.</p>
     </td>
   </tr>
-  <tr>
-    <td colspan="2" valign="top">
-      <a href="https://github.com/RahulGowda26/foray-web"><strong>FORAY</strong></a>
-      <br/><sub><code>Product Web</code> <code>Launch</code></sub>
-      <p>Multi-page product launch website with Android release and iOS signup workflows.</p>
-    </td>
-  </tr>
 </table>
 
 ---
