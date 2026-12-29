@@ -76,23 +76,6 @@ I'm **Rahul**, a developer focused on turning ambitious ideas into reliable, rea
 
 ---
 
-### GitHub Activity
-
-<div align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=RahulGowda26&show_icons=true&theme=transparent&hide_border=true&rank_icon=github" alt="GitHub Stats" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=RahulGowda26&layout=compact&theme=transparent&hide_border=true" alt="Top Languages" />
-</div>
-
-<p align="center">
-  <img src="https://streak-stats.demolab.com?user=RahulGowda26&theme=transparent&hide_border=true" alt="GitHub Streak" />
-</p>
-
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=RahulGowda26&theme=github-compact&hide_border=true&area=true" width="100%" alt="Contribution Activity Graph" />
-</p>
-
----
-
 <div align="center">
 
 <a href="https://github.com/RahulGowda26">
